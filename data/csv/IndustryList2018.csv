@@ -1,0 +1,125 @@
+standard_industry_classification_code,standard_industry_classification_number,standard_industry_classification_description
+I1,11,Agriculture
+I2 ,12,Forestry
+I3,13,Fishing
+I4,21,Coal
+I5,22,Petroleum
+I6,23,Gold
+I7,24,Metal Ores
+I8,25,Stone
+I9,29, Services
+I10,301,"Meat, fish, fruit, vegetables, oils and fats "
+I11,302,Dairy
+I12,303,Grain and animal feeds
+I13,304,Other food products
+I14,305,Beverages
+I15,306, Tobacco
+I16,311,Textiles
+I17,312,Other textiles 
+I18,313,Knitted fabrics
+I19,314,Wearing apparel
+I20,315,Leather
+I21,317,Footwear
+I22,321,Sawmilling of wood
+I23,322,Wood products
+I24,323,Paper
+I25,324,Publishing
+I26,325-6,Printing and reproduction
+I27,331,Coke products
+I28,332,Petroleum refineries
+I29,334,Basic chemicals
+I30,335,Other chemicals 
+I31,337,Rubber 
+I32,338,Plastic 
+I33,341,Glass
+I34,342,Non-metallic minerals
+I35,351,Iron and steel
+I36,352,Precious metals
+I37,353,Casting of metals
+I38,354,Structural metal
+I39,355,Other fabricated metal
+I40,356,General purpose machinery
+I41,357,Special purpose machinery 
+I42,358,Household appliances
+I43,359,Computing machinery
+I44,361,Electric motors
+I45,366,Other electric
+I46,371-2,Other electric components
+I47,373,Television and radios
+I48,374-5,Medical appliances
+I49,381,Motor vehicles
+I50,382,Vehicle bodies
+I51,383,Vehicle parts
+I52,384,"Ships, boats"
+I53,385,Locomotives
+I54,386,Aircraft
+I55,387,Equipment
+I56,391,Furniture
+I57,392, Other manufacturing
+I58,395,Recycling
+I59,41,Electricity
+I60,42,Water
+I61,501,Site preparation
+I62,502,Engineering 
+I63,503,Installation
+I64,504,Completion
+I65,505,Equipment 
+I66,611,Fee basis
+I67,612,Agricultural raw materials
+I68,613,Household goods 
+I69,614,Non-agricultural products
+I70,615,"Machinery, equipment and supplies"
+I71,619,Other wholesale trade 
+I72,621,Non-specialised retail trade
+I73,622,Retail trade in food
+I74,623/4,Other retail trade
+I75,625,Other retail trade
+I76,626,Repair of goods
+I77,631/4,Motor vehicles
+I78,632,Repair of vehicles
+I79,633,Motor vehicle parts
+I80,635,Automotive fuel
+I81,641,Hotels
+I82,642,Restaurants
+I83,711,Railway transport
+I84,712,Other land transport
+I85,72,Water transport
+I86,73,Air transport
+I87,741,Supporting transport activities
+I88,751,Postal courier activities
+I89,752,Telecommuni-cations
+I90,811,Monetary 
+I91,812,Other financial 
+I92,821,Insurance and pensions
+I93,831,Auxiliary financial 
+I94,832,Activities to insurance and pension 
+I95,84 Own, Owner occupied
+I96,841,Lease
+I97,842,Fee basis
+I98,851,Renting of transport equipment
+I99,852,Renting of machinery
+I100,853,Renting of goods
+I101,861,Hardware consultancy
+I102,862,Software consultancy
+I103,863,Data processing
+I104,865,Repair of computers
+I105,87,Research and development
+I106,881,Legal and accounting
+I107,882,Architectural and engineering
+I108,883,Advertising
+I109,889,Other business activities
+I110,91 Central, Central government
+I111,91 Provincial,Provincial government
+I112,91 Local,Local government
+I113,92,Education
+I114,931,Human health
+I115,932,Veterinary 
+I116,933,Social work
+I117,94,Sewage and refuse
+I118,951,Professional
+I119,952,Membership
+I120,961,Entertainment
+I121,963,Museums
+I122,964,Recreational 
+I123,990,Other services
+I124,Non-observed,"Informal, illicit, non-profit, and households"

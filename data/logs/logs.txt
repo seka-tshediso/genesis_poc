@@ -1,0 +1,159 @@
+> Entering new SQL Agent Executor chain...
+
+Invoking: `sql_db_list_tables` with `{}`
+
+
+bronze_industry_list_2018, bronze_product_list_2018, bronze_supply_2018, bronze_total_supply_2018, bronze_total_use_2018, bronze_use_2018, gold_multiplier_matrix, gold_sam_2018, silver_industry_bridge, silver_product_bridge, silver_supply_2018, silver_use_2018
+Invoking: `sql_db_schema` with `{'table_names': 'gold_sam_2018, gold_multiplier_matrix, silver_industry_bridge, silver_product_bridge'}`
+
+
+
+CREATE TABLE gold_multiplier_matrix (
+        from_account TEXT, 
+        to_account TEXT, 
+        value FLOAT
+)
+
+/*
+3 rows from gold_multiplier_matrix table:
+from_account    to_account      value
+ Accommodation   Accommodation  1.0679260524397747
+ Aircraft, spacecraft    Accommodation  0.011911519099737507
+ Alcohol beverages       Accommodation  0.10113180836446928
+*/
+
+
+CREATE TABLE gold_sam_2018 (
+        from_account TEXT, 
+        to_account TEXT, 
+        value_zar_m FLOAT
+)
+
+/*
+3 rows from gold_sam_2018 table:
+from_account    to_account      value_zar_m
+Agriculture      Cereals, oilseeds      59997.02914
+Agriculture      Vegetables, fruits     90161.16159
+Agriculture      Live animals   83645.98156
+*/
+
+
+CREATE TABLE silver_industry_bridge (
+        industry_code TEXT, 
+        sic_number TEXT, 
+        industry_name TEXT
+)
+
+/*
+3 rows from silver_industry_bridge table:
+industry_code   sic_number      industry_name
+I1      11      Agriculture
+I2      12      Forestry
+I3      13      Fishing
+*/
+
+
+CREATE TABLE silver_product_bridge (
+        product_number TEXT, 
+        cpc_code TEXT, 
+        product_name TEXT
+)
+
+/*
+3 rows from silver_product_bridge table:
+product_number  cpc_code        product_name
+P1       011/4   Cereals, oilseeds
+P2       012-3/5-9       Vegetables, fruits
+P3       021-9   Live animals
+*/Based on the schemas of the tables, here are some questions you can answer:
+
+**Using `gold_sam_2018`:**
+
+* What is the total value of transactions from account X to account Y in 2018?
+* What are the top 5 accounts that received the most money from account X in 2018?
+* What is the total value of transactions from a specific industry (using `silver_industry_bridge` to map industry names to `from_account`) to a specific product (using `silver_product_bridge` to map product names to `to_account`)?
+* What is the distribution of transactions from a specific account to all other accounts?
+
+**Using `gold_multiplier_matrix`:**
+
+* What is the total economic impact (direct, indirect, and induced) on account X for every R1 of output from account Y?
+* What are the top 5 accounts that are most impacted by a R1 increase in output from account X?
+* What is the total multiplier effect of a specific industry (using `silver_industry_bridge`) on the economy?  This would require summing the multipliers across all `to_account` for a given `from_account`.
+* What industries have the largest multiplier effects on a specific sector?
+
+**Combining tables:**
+
+* You can combine the `gold_sam_2018` table with the bridge tables (`silver_industry_bridge` and `silver_product_bridge`) to analyze transactions in terms of industry and product names instead of codes.  For example, you could ask: "What is the total value of transactions from the 'Agriculture' industry to the 'Cereals, oilseeds' product?"
+* You could potentially combine the `gold_multiplier_matrix` with the bridge tables to analyze multiplier effects in terms of industry and product names.
+
+
+Remember to replace X and Y with actual account names.  The specific questions you can ask will depend on the contents of the `from_account` and `to_account` columns in each table.
+
+
+> Finished chain.
+/home/tshediso/qna/genesis/explore/streamlit/app.py:6: LangChainDeprecationWarning: Importing SQLDatabase from langchain is deprecated. Please replace deprecated imports:
+
+>> from langchain import SQLDatabase
+
+with new imports of:
+
+>> from langchain_community.utilities import SQLDatabase
+You can use the langchain cli to **automatically** upgrade many imports. Please see documentation here <https://python.langchain.com/docs/versions/v0_2/>
+  from langchain.sql_database import SQLDatabase
+/home/tshediso/qna/genesis/explore/streamlit/app.py:8: LangChainDeprecationWarning: Importing create_sql_agent from langchain.agents is deprecated. Please replace deprecated imports:
+
+>> from langchain.agents import create_sql_agent
+
+with new imports of:
+
+>> from langchain_community.agent_toolkits.sql.base import create_sql_agent
+You can use the langchain cli to **automatically** upgrade many imports. Please see documentation here <https://python.langchain.com/docs/versions/v0_2/>
+  from langchain.agents import create_sql_agent
+/home/tshediso/qna/genesis/explore/streamlit/app.py:10: LangChainDeprecationWarning: Importing SQLDatabaseToolkit from langchain.agents.agent_toolkits is deprecated. Please replace deprecated imports:
+
+>> from langchain.agents.agent_toolkits import SQLDatabaseToolkit
+
+with new imports of:
+
+>> from langchain_community.agent_toolkits.sql.toolkit import SQLDatabaseToolkit
+You can use the langchain cli to **automatically** upgrade many imports. Please see documentation here <https://python.langchain.com/docs/versions/v0_2/>
+  from langchain.agents.agent_toolkits import SQLDatabaseToolkit
+
+
+> Entering new SQL Agent Executor chain...
+
+Invoking: `sql_db_list_tables` with `{}`
+
+
+bronze_industry_list_2018, bronze_product_list_2018, bronze_supply_2018, bronze_total_supply_2018, bronze_total_use_2018, bronze_use_2018, gold_multiplier_matrix, gold_sam_2018, silver_industry_bridge, silver_product_bridge, silver_supply_2018, silver_use_2018
+Invoking: `sql_db_schema` with `{'table_names': 'gold_sam_2018'}`
+
+
+
+CREATE TABLE gold_sam_2018 (
+        from_account TEXT, 
+        to_account TEXT, 
+        value_zar_m FLOAT
+)
+
+/*
+3 rows from gold_sam_2018 table:
+from_account    to_account      value_zar_m
+Agriculture      Cereals, oilseeds      59997.02914
+Agriculture      Vegetables, fruits     90161.16159
+Agriculture      Live animals   83645.98156
+*/
+Invoking: `sql_db_query` with `{'query': 'SELECT to_account, SUM(value_zar_m) AS total_received FROM gold_sam_2018 GROUP BY to_account ORDER BY total_received DESC LIMIT 5;'}`
+
+
+[(' Public administration', 703506.51578), (' Other business services', 535284.9838394), ('Construction services', 469806.95685), (' Education services', 426545.85047), (' Support services', 419326.167264046)]The top 5 accounts that received the most money are:
+
+1.  Public administration: 703,506.52 million ZAR
+2.  Other business services: 535,284.98 million ZAR
+3.  Construction services: 469,806.96 million ZAR
+4.  Education services: 426,545.85 million ZAR
+5.  Support services: 419,326.17 million ZAR
+
+
+
+> Finished chain.

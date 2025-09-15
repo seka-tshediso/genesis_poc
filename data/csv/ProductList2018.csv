@@ -1,0 +1,109 @@
+product_number,central_product_classification_code,central_product_classification_description
+P1, 011/4," Cereals, oilseeds"
+P2, 012-3/5-9," Vegetables, fruits"
+P3, 021-9, Live animals
+P4, 031-2, Forestry
+P5, 041-2/9, Fish
+P6, 110," Coal, lignite; peat"
+P7, 120," Crude petroleum, gas"
+P8, 141-2, Metal ores
+P9, 150-4," Stone, sand, clay"
+P10, 161-3, Other minerals
+P11, 171-4," Electricity, steam"
+P12, 180, Natural water
+P13, 211, Meat
+P14, 212, Prepared fish
+P15, 213, Prepared vegetables
+P16, 214," Prepared fruit, nuts"
+P17, 215-7," Oils, fats"
+P18, 221-3," Dairy products, egg"
+P19, 231-2," Grain mill, starches and syrup products"
+P20, 233, Animal feeding
+P21, 234, Bakery products
+P22, 235, Sugar
+P23, 236," Cocoa, chocolate"
+P24, 239,"Macaroni, noodles and food n.e.c."
+P25, 241-3, Alcohol beverages
+P26, 244, Soft drinks
+P27, 250, Tobacco products
+P28, 261-8," Yarn, thread; textile"
+P29, 271, Made-up textile
+P30, 272, Carpets
+P31, 273/9, Textile n.e.c.
+P32, 281," Knitted, crocheted"
+P33, 282-3, Wearing apparel
+P34, 291-2, Leather
+P35, 293-6, Footwear
+P36, 311-7/9, Wood
+P37, 321," Pulp, paper"
+P38, 322-8, Printing
+P39, 331-2/6-7, Coke oven
+P40, 333-5, Petroleum oils
+P41, 341-8," Basic chemicals, fertilizers and pesticides"
+P42, 351," Paints, varnishes"
+P43, 352, Pharmaceutical
+P44, 353," Soap, perfumes"
+P45, 354-5, Chemicals n.e.c.
+P46, 361-2," Rubber tyres, tubes and other rubber"
+P47, 363-4/9, Plastics
+P48, 371, Glass
+P49, 372, Non-structural ceramic
+P50, 373, Clay products
+P51, 374," Plaster, lime, cement"
+P52, 375," Concrete, cement, plaster"
+P53, 376/9, Other non-metallic
+P54, 381, Furniture
+P55, 382, Jewellery
+P56, 383-7/9, Other manufacturing
+P57, 391-3/9," Wastes, scraps"
+P58, 411," Basic iron, steel"
+P59, 412," Iron, steel products"
+P60, 413-6, Basic precious metals
+P61, 421-3," Structural metal, tanks and reservoirs"
+P62, 429, Other fabricated metal
+P63, 431-3," Engines, turbines, pumps, compressors, bearings and gears"
+P64, 435," Lifting, handling equipment"
+P65, 434/9, Other general machinery
+P66, 441-7/9, Special-purpose machinery
+P67, 448, Domestic appliances
+P68, 451-2, Office machinery
+P69, 461-5/9, Electrical machinery
+P70, 471-6/8-9," Radio, television"
+P71, 481-4, Medical appliances
+P72, 491," Motor vehicles, parts"
+P73, 492, Bodies (coachwork)
+P74, 493-4," Ships, boats"
+P75, 495," Railway, rolling stock"
+P76, 496," Aircraft, spacecraft"
+P77, 499, Other transport equipment
+P78,5,Construction services
+P79, 611-2, Wholesale trade
+P80, 621-5, Retail trade
+P81, 631-2, Accommodation
+P82, 633-4, Food serving services
+P83, 641-2, Passenger transportation
+P84, 651-3, Freight transport services
+P85, 660/71-6/9," Rental, supporting transport"
+P86, 681," Postal, courier services"
+P87, 691," Electricity, gas distribution"
+P88, 692, Water distribution services
+P89, FISIM, FISIM
+P90, 711-2, Other Financial Services
+P91, 713-4," Insurance, pension services"
+P92, 715-6, Auxiliary to financial services
+P93, Owner, Owner Occupied
+P94, 721-2, Other Real estate services
+P95, 731-3, Leasing or rental services
+P96, 811-4, Research and development
+P97, 821-4," Legal, accounting services"
+P98, 831-9, Other business services
+P99, 841-6, Telecommunications
+P100, 85/6/7/8, Support services
+P101, 891-4," Publishing, printing"
+P102, 911-3/41-5/9, Public administration
+P103, 921-5/9, Education services
+P104, 931-5," Human health, social care"
+P105, 951-2/9/90, Membership organizations
+P106, 961-6/9," Recreational, cultural"
+P107, 971-3/9, Other services n.e.c. 
+P108, 980, Domestic services
